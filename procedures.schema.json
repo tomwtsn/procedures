@@ -2,7 +2,11 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "IR Procedure Library",
   "type": "object",
-  "required": ["version", "lastUpdated", "procedureTypes"],
+  "required": [
+    "version",
+    "lastUpdated",
+    "procedureTypes"
+  ],
   "additionalProperties": false,
   "properties": {
     "version": {
@@ -18,7 +22,9 @@
     "procedureTypes": {
       "type": "array",
       "minItems": 1,
-      "items": { "$ref": "#/definitions/procedureType" }
+      "items": {
+        "$ref": "#/definitions/procedureType"
+      }
     }
   },
   "definitions": {
@@ -30,35 +36,123 @@
     "lines": {
       "type": "array",
       "minItems": 1,
-      "items": { "type": "string", "minLength": 1 },
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
       "description": "One entry per line."
     },
     "procedureType": {
       "type": "object",
-      "required": ["id", "name", "procedures"],
+      "required": [
+        "id",
+        "name"
+      ],
       "additionalProperties": false,
       "properties": {
-        "id": { "$ref": "#/definitions/id" },
-        "name": { "type": "string", "minLength": 1, "description": "Shown in the Procedure Type dropdown." },
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Shown in the Procedure Type dropdown."
+        },
         "procedures": {
           "type": "array",
           "minItems": 1,
-          "items": { "$ref": "#/definitions/procedure" }
+          "items": {
+            "$ref": "#/definitions/procedure"
+          }
+        },
+        "subcategories": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/subcategory"
+          },
+          "description": "Optional. Use instead of procedures to group procedures."
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "procedures"
+          ]
+        },
+        {
+          "required": [
+            "subcategories"
+          ]
+        }
+      ]
+    },
+    "subcategory": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "procedures"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Shown in the subcategory list."
+        },
+        "procedures": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/procedure"
+          }
         }
       }
     },
     "procedure": {
       "type": "object",
-      "required": ["id", "name", "access", "equipment", "position", "consent", "postProcedure"],
+      "required": [
+        "id",
+        "name",
+        "access",
+        "equipment",
+        "position",
+        "consent",
+        "postProcedure"
+      ],
       "additionalProperties": false,
       "properties": {
-        "id": { "$ref": "#/definitions/id" },
-        "name": { "type": "string", "minLength": 1, "description": "Shown in the Procedure Name dropdown." },
-        "access": { "$ref": "#/definitions/lines", "description": "Access. One entry per line." },
-        "equipment": { "$ref": "#/definitions/lines", "description": "Equipment. One entry per line." },
-        "position": { "$ref": "#/definitions/lines", "description": "Patient position. One entry per line." },
-        "consent": { "$ref": "#/definitions/lines", "description": "Consent points. One entry per line." },
-        "postProcedure": { "$ref": "#/definitions/lines", "description": "Post-procedure instructions. One entry per line." }
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Shown in the Procedure Name dropdown."
+        },
+        "access": {
+          "$ref": "#/definitions/lines",
+          "description": "Access. One entry per line."
+        },
+        "equipment": {
+          "$ref": "#/definitions/lines",
+          "description": "Equipment. One entry per line."
+        },
+        "position": {
+          "$ref": "#/definitions/lines",
+          "description": "Patient position. One entry per line."
+        },
+        "consent": {
+          "$ref": "#/definitions/lines",
+          "description": "Consent points. One entry per line."
+        },
+        "postProcedure": {
+          "$ref": "#/definitions/lines",
+          "description": "Post-procedure instructions. One entry per line."
+        }
       }
     }
   }

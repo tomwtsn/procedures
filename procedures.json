@@ -1,22 +1,14 @@
 {
-  "version": 1,
+  "version": 2,
   "lastUpdated": "2026-11-26",
   "procedureTypes": [
     {
       "id": "arterial",
       "name": "Arterial",
-      "procedures": [
-        {
-          "id": "arterial-angioplasty",
-          "name": "Angioplasty",
-          "access": ["Access line 1"],
-          "equipment": ["Equipment item 1", "Equipment item 2"],
-          "position": ["Position line 1"],
-          "consent": ["Consent point 1"],
-          "postProcedure": ["Post-procedure instruction 1"]
-        },
-        { "id": "arterial-stent", "name": "Stent", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
-        { "id": "arterial-embolisation", "name": "Embolisation", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] }
+      "subcategories": [
+        { "id": "arterial-aortic", "name": "Aortic", "procedures": [] },
+        { "id": "arterial-visceral", "name": "Visceral", "procedures": [] },
+        { "id": "arterial-peripheral", "name": "Peripheral", "procedures": [] }
       ]
     },
     {
