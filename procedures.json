@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-11-26",
+  "procedureTypes": [
+    {
+      "id": "procedure-type-1",
+      "name": "Procedure Type 1",
+      "procedures": [
+        {
+          "id": "procedure-1a",
+          "name": "Procedure Name 1A",
+          "access": [
+            "Access line 1",
+            "Access line 2"
+          ],
+          "equipment": [
+            "Equipment item 1",
+            "Equipment item 2",
+            "Equipment item 3"
+          ],
+          "position": [
+            "Position line 1"
+          ],
+          "consent": [
+            "Consent point 1",
+            "Consent point 2"
+          ],
+          "postProcedure": [
+            "Post-procedure instruction 1",
+            "Post-procedure instruction 2"
+          ]
+        },
+        {
+          "id": "procedure-1b",
+          "name": "Procedure Name 1B",
+          "access": ["Access line 1"],
+          "equipment": ["Equipment item 1"],
+          "position": ["Position line 1"],
+          "consent": ["Consent point 1"],
+          "postProcedure": ["Post-procedure instruction 1"]
+        }
+      ]
+    },
+    {
+      "id": "procedure-type-2",
+      "name": "Procedure Type 2",
+      "procedures": [
+        {
+          "id": "procedure-2a",
+          "name": "Procedure Name 2A",
+          "access": ["Access line 1"],
+          "equipment": ["Equipment item 1"],
+          "position": ["Position line 1"],
+          "consent": ["Consent point 1"],
+          "postProcedure": ["Post-procedure instruction 1"]
+        }
+      ]
+    }
+  ]
+}
