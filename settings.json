@@ -1,0 +1,8 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["/procedures.json"],
+      "url": "./procedures.schema.json"
+    }
+  ]
+}
