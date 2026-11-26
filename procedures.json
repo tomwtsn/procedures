@@ -3,57 +3,63 @@
   "lastUpdated": "2026-11-26",
   "procedureTypes": [
     {
-      "id": "procedure-type-1",
-      "name": "Procedure Type 1",
+      "id": "arterial",
+      "name": "Arterial",
       "procedures": [
         {
-          "id": "procedure-1a",
-          "name": "Procedure Name 1A",
-          "access": [
-            "Access line 1",
-            "Access line 2"
-          ],
-          "equipment": [
-            "Equipment item 1",
-            "Equipment item 2",
-            "Equipment item 3"
-          ],
-          "position": [
-            "Position line 1"
-          ],
-          "consent": [
-            "Consent point 1",
-            "Consent point 2"
-          ],
-          "postProcedure": [
-            "Post-procedure instruction 1",
-            "Post-procedure instruction 2"
-          ]
-        },
-        {
-          "id": "procedure-1b",
-          "name": "Procedure Name 1B",
+          "id": "arterial-angioplasty",
+          "name": "Angioplasty",
           "access": ["Access line 1"],
-          "equipment": ["Equipment item 1"],
+          "equipment": ["Equipment item 1", "Equipment item 2"],
           "position": ["Position line 1"],
           "consent": ["Consent point 1"],
           "postProcedure": ["Post-procedure instruction 1"]
-        }
+        },
+        { "id": "arterial-stent", "name": "Stent", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "arterial-embolisation", "name": "Embolisation", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] }
       ]
     },
     {
-      "id": "procedure-type-2",
-      "name": "Procedure Type 2",
+      "id": "venous",
+      "name": "Venous",
       "procedures": [
-        {
-          "id": "procedure-2a",
-          "name": "Procedure Name 2A",
-          "access": ["Access line 1"],
-          "equipment": ["Equipment item 1"],
-          "position": ["Position line 1"],
-          "consent": ["Consent point 1"],
-          "postProcedure": ["Post-procedure instruction 1"]
-        }
+        { "id": "venous-venoplasty", "name": "Venoplasty", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "venous-stent", "name": "Stent", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "venous-embolisation", "name": "Embolisation", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] }
+      ]
+    },
+    {
+      "id": "renal-tract",
+      "name": "Renal Tract",
+      "procedures": [
+        { "id": "renal-nephrostomy-insertion", "name": "Nephrostomy insertion", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "renal-nephrostomy-exchange", "name": "Nephrostomy exchange", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "renal-antegrade-stent-via-nephrostomy", "name": "Antegrade ureteric stent insertion via existing nephrostomy", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "renal-primary-antegrade-stent", "name": "Primary antegrade ureteric stent", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "renal-retrograde-stent-exchange-ileal-conduit", "name": "Retrograde ureteric stent exchange via ileal conduit", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] }
+      ]
+    },
+    {
+      "id": "biliary-tract",
+      "name": "Biliary Tract",
+      "procedures": [
+        { "id": "biliary-external-drain", "name": "External drain", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "biliary-internal-external-drain", "name": "Internal-external drain", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "biliary-balloon-plasty", "name": "Balloon plasty", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "biliary-primary-metal-stent", "name": "Primary metal stent", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "biliary-primary-biodegradable-stent", "name": "Primary biodegradable stent", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "biliary-internalisation-metal-stent", "name": "Internalisation of external drain with metal stent", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "biliary-internalisation-biodegradable-stent", "name": "Internalisation of drain with biodegradable stent", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "biliary-removal-external-drain", "name": "Removal of external drain", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] }
+      ]
+    },
+    {
+      "id": "gi",
+      "name": "GI",
+      "procedures": [
+        { "id": "gi-gj-tube-exchange", "name": "Gastrojejunal tube exchange", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "gi-gj-tube-replacement", "name": "Gastrojejunal tube replacement", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] },
+        { "id": "gi-rig-insertion", "name": "RIG insertion", "access": [], "equipment": [], "position": [], "consent": [], "postProcedure": [] }
       ]
     }
   ]
